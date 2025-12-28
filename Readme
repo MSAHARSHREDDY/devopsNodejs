@@ -1,0 +1,4 @@
+->To build docker image
+    docker build -t devopsNodejs(ImageName can be anything)
+->To run my docker image
+    docker run -p 8080:8080 -it imageId(docker imageId)
